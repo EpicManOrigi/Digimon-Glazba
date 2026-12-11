@@ -5,8 +5,13 @@
     "src": "https://archive.org/download/koji-wada-butter-fly-original-version-high-quality/Koji%20Wada%20-%20Butter-Fly%20%28Original%20version%2C%20High%20quality%29.mp3"
   },
   {
-    "title": "AiM",
-    "artist": "Ashita wa Atashi no Kaze ga Fuku",
+    "title": "Ashita wa Atashi no Kaze ga Fuku",
+    "artist": "AiM",
     "src": "https://archive.org/download/ai-m-keep-on/AiM%20-%20Ashita%20wa%20Atashi%20no%20Kaze%20ga%20Fuku.mp3"
-  }
+  },
+  {
+    "title": "I Wish",
+    "artist": "AiM",
+    "src": "https://archive.org/download/ai-m-keep-on/AiM%20-%20I%20Wish.mp3"
+  },
 ]

@@ -1,10 +1,5 @@
 [
   {
-    "title": "Butter-Fly",
-    "artist": "Koji Wada",
-    "src": "https://archive.org/download/koji-wada-butter-fly-original-version-high-quality/Koji%20Wada%20-%20Butter-Fly%20%28Original%20version%2C%20High%20quality%29.mp3"
-  },
-  {
     "title": "Ashita wa Atashi no Kaze ga Fuku",
     "artist": "AiM",
     "src": "https://archive.org/download/ai-m-keep-on/AiM%20-%20Ashita%20wa%20Atashi%20no%20Kaze%20ga%20Fuku.mp3"
@@ -13,5 +8,95 @@
     "title": "I Wish",
     "artist": "AiM",
     "src": "https://archive.org/download/ai-m-keep-on/AiM%20-%20I%20Wish.mp3"
+  }
+  {
+    "title": "Keep On",
+    "artist": "AiM",
+    "src": "https://archive.org/download/ai-m-keep-on/AiM%20-%20Keep%20On.mp3"
+  },
+  {
+    "title": "DiVE!!",
+    "artist": "Amatsuki",
+    "src": "https://archive.org/download/ai-m-keep-on/Amatsuki%20-%20DiVE%21%21.mp3"
+  },
+  {
+    "title": "Bolero",
+    "artist": "",
+    "src": "https://archive.org/download/ai-m-keep-on/Digimon%20Adventure%20OST%20%2358%20-%20Bolero.mp3"
+  },
+  {
+    "title": "Gōing! Going! My soul!!",
+    "artist": "Savers OP1",
+    "src": "https://dn720006.ca.archive.org/0/items/ai-m-keep-on/Digimon%20Savers%20OP%201%20Theme%20Song%20%5BFULL%5D%20Gou-ing%21%20Going%21%20My%20Soul%21.mp3"
+  },
+  {
+    "title": "Hirari",
+    "artist": "Savers OP2",
+    "src": "https://archive.org/download/ai-m-keep-on/Digimon%20Savers%20OP%202%20%5BFULL%5D%20Hirari.mp3"
+  },
+  {
+    "title": "Brave Heart",
+    "artist": "Miyazaki Ayumi",
+    "src": "https://archive.org/download/ai-m-keep-on/Miyazaki%20Ayumi%20-%20Brave%20Heart.mp3"
+  },
+  {
+    "title": "Brave Heart",
+    "artist": "Miyazaki Ayumi",
+    "src": "https://archive.org/download/ai-m-keep-on/Miyazaki%20Ayumi%20-%20Brave%20Heart.mp3"
+  },
+  {
+    "title": "The Last Element",
+    "artist": "Miyazaki Ayumi",
+    "src": "https://archive.org/download/ai-m-keep-on/Miyazaki%20Ayumi%20-%20The%20Last%20Element.mp3"
+  },
+  {
+    "title": "NEVER GIVE UP",
+    "artist": "XROS WARS OP1",
+    "src": "https://archive.org/download/ai-m-keep-on/NEVER%20GIVE%20UP%20DIGIMON%20XROS%20WARS%201%20OPENING.mp3"
+  },
+  {
+    "title": "With Broken Wings (Kōichi no Theme)",
+    "artist": "Sung",
+    "src": "https://archive.org/download/ai-m-keep-on/Oreta%20Tsubasa%20de%20%E2%80%93With%20Broken%20Wings%E2%80%93%20~Kouichi%20no%20Theme~.mp3"
+  },
+  {
+    "title": "Gatchen!",
+    "artist": "SymaG",
+    "src": "https://archive.org/download/ai-m-keep-on/SymaG%20-%20Gatchen%21.mp3"
+  },
+  {
+    "title": "An Endless Tale",
+    "artist": "Wada Kouji & AiM",
+    "src": "https://archive.org/download/ai-m-keep-on/Wada%20Kouji%20%26%20AiM%20-%20An%20Endless%20Tale.mp3"
+  },
+  {
+    "title": "FIRE!!",
+    "artist": "Wada Kouji",
+    "src": "https://archive.org/download/ai-m-keep-on/Wada%20Kouji%20-%20FIRE%21%21.mp3"
+  },
+  {
+    "title": "Seven",
+    "artist": "Wada Kouji",
+    "src": "https://archive.org/download/ai-m-keep-on/Wada%20Kouji%20-%20Seven.mp3"
+  },
+  {
+    "title": "Butter-Fly",
+    "artist": "Koji Wada",
+    "src": "https://archive.org/download/koji-wada-butter-fly-original-version-high-quality/Koji%20Wada%20-%20Butter-Fly%20%28Original%20version%2C%20High%20quality%29.mp3"
+  },
+  {
+    "title": "Target ~Akai Shougeki~"",
+    "artist": "Wada Kouji",
+    "src": "https://archive.org/download/ai-m-keep-on/Wada%20Kouji%20-%20Target%20~Akai%20Shougeki~.mp3"
+  },
+  {
+    "title": "The Biggest Dreamer",
+    "artist": "Wada Kouji",
+    "src": "https://archive.org/download/ai-m-keep-on/Wada%20Kouji%20-%20The%20Biggest%20Dreamer.mp3"
+  },
+  {
+    "title": "FACTION",
+    "artist": "Wienners",
+    "src": "https://archive.org/download/ai-m-keep-on/Wienners%E3%80%8EFACTION%E3%80%8FMusic%20Video%20%28TV%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E3%83%87%E3%82%B8%E3%83%A2%E3%83%B3%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%88%E3%82%B2%E3%83%BC%E3%83%A0%E3%80%8DOP%E4%B8%BB%E9%A1%8C%E6%AD%8C%29.mp3"
   }
 ]

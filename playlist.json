@@ -30,6 +30,11 @@
     "src": "https://archive.org/download/ai-m-keep-on/Amatsuki%20-%20DiVE%21%21.mp3"
   },
   {
+    "title": "Believer",
+    "artist": "IKUO",
+    "src": "https://dn710104.ca.archive.org/0/items/digimon-savers-believer-tataaaziin-diih-mh/Digimon%20Savers%20-%20Believer%20-%20Tat%C3%A1%C3%A1%C3%A1z%C3%AD%C3%ACn%20D%C3%AD%C3%ACh%20Mh.mp3"
+  },
+  {
     "title": "Butter-Fly",
     "artist": "Kōji Wada",
     "src": "https://archive.org/download/koji-wada-butter-fly-original-version-high-quality/Koji%20Wada%20-%20Butter-Fly%20%28Original%20version%2C%20High%20quality%29.mp3"
@@ -71,8 +76,68 @@
   },
   {
     "title": "An Endless Tale",
-    "artist": "Wada Kouji & AiM",
+    "artist": "Kōji Wada & AiM",
     "src": "https://archive.org/download/ai-m-keep-on/Wada%20Kouji%20%26%20AiM%20-%20An%20Endless%20Tale.mp3"
+  },
+  {
+    "title": "WILD CHILD BOUND",
+    "artist": "Masatake Fujishige",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/WILD%20CHILD%20BOUND%20-%20EVO%20%28Digimon%20Tamers%20OST%29.mp3"
+  },
+  {
+    "title": "Mad Pulse",
+    "artist": "MADKID",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/MADKID%20_%20Mad%20Pulse.mp3"
+  },
+  {
+    "title": "SLASH",
+    "artist": "Michihiko Ohta",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/%E3%80%90%E6%AD%8C%E8%A9%9E%E4%BB%98%E3%80%91SLASH%21%21.mp3"
+  },
+  {
+    "title": "Beat Hit",
+    "artist": "Miyazaki Ayumi",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/Miyazaki%20Ayumi%20Beat%20Hit.mp3"
+  },
+  {
+    "title": "Brave Heart",
+    "artist": "Miyazaki Ayumi",
+    "src": "https://archive.org/download/ai-m-keep-on/Miyazaki%20Ayumi%20-%20Brave%20Heart.mp3"
+  },
+  {
+    "title": "Break up!",
+    "artist": "Miyazaki Ayumi",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/Digimon%2002%20Evolution%20Theme%20-%20Break%20Up%21.mp3"
+  },
+  {
+    "title": "SHAKARIKI!!",
+    "artist": "Miyazaki Ayumi",
+    "src": "https://ia903107.us.archive.org/21/items/shakariki-ayumi-miyazaki/SHAKARIKI%21%21%20-%20Ayumi%20Miyazaki.mp3"
+  },
+  {
+    "title": "The Last Element",
+    "artist": "Miyazaki Ayumi",
+    "src": "https://archive.org/download/ai-m-keep-on/Miyazaki%20Ayumi%20-%20The%20Last%20Element.mp3"
+  },
+  {
+    "title": "First Riders",
+    "artist": "Sanchiko Omori",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/First%20Riders.mp3"
+  },
+  {
+    "title": "Gōing! Going! My soul!!",
+    "artist": "Savers OP1",
+    "src": "https://dn720006.ca.archive.org/0/items/ai-m-keep-on/Digimon%20Savers%20OP%201%20Theme%20Song%20%5BFULL%5D%20Gou-ing%21%20Going%21%20My%20Soul%21.mp3"
+  },
+  {
+    "title": "Hirari",
+    "artist": "Savers OP2",
+    "src": "https://archive.org/download/ai-m-keep-on/Digimon%20Savers%20OP%202%20%5BFULL%5D%20Hirari.mp3"
+  },
+  {
+    "title": "With Broken Wings (Kōichi no Theme)",
+    "artist": "Sung",
+    "src": "https://archive.org/download/ai-m-keep-on/Oreta%20Tsubasa%20de%20%E2%80%93With%20Broken%20Wings%E2%80%93%20~Kouichi%20no%20Theme~.mp3"
   },
   {
     "title": "Be My Light",
@@ -108,5 +173,35 @@
     "title": "X-treme Fight",
     "artist": "Takayoshi Tanimoto",
     "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/X-treme%20Fight.mp3"
+  },
+  {
+    "title": "New World",
+    "artist": "Twill",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/Twill%20-%20New%20World.mp3"
+  },
+  {
+    "title": "STAND UP",
+    "artist": "Twill",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/Twill%20-%20STAND%20UP.mp3"
+  },
+  {
+    "title": "FACTION",
+    "artist": "Wienners",
+    "src": "https://archive.org/download/ai-m-keep-on/Wienners%E3%80%8EFACTION%E3%80%8FMusic%20Video%20%28TV%E3%82%A2%E3%83%8B%E3%83%A1%E3%80%8C%E3%83%87%E3%82%B8%E3%83%A2%E3%83%B3%E3%82%B4%E3%83%BC%E3%82%B9%E3%83%A0%E3%80%8DOP%E4%B8%BB%E9%A1%8C%E6%AD%8C%29.mp3"
+  },
+  {
+    "title": "NEVER GIVE UP",
+    "artist": "XROS WARS OP1",
+    "src": "https://archive.org/download/ai-m-keep-on/NEVER%20GIVE%20UP%20DIGIMON%20XROS%20WARS%201%20OPENING.mp3"
+  },
+  {
+    "title": "Legend Xros Wars",
+    "artist": "YOFFY & Takafumi Iwasaki",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/Digimon%20Xros%20Wars%20-%20Legend%20Xros%20Wars.mp3"
+  },
+  {
+    "title": "MAKUAKE",
+    "artist": "Yoshimasa Masukura",
+    "src": "https://ia600901.us.archive.org/15/items/digimon-adventure-2020-theme-song-break-the-chain-takayoshi-tanimoto/MAKUAKE.mp3"
   }
 ]
